@@ -379,19 +379,19 @@ python lysins_finder_super.py
   -t Bacteria (or 'Virus')                          # prokka kingdom type; Bacteria or Virus (for phages)
   -c 0.95                                           # cdhit cluster cutoff
   -m hmmer (or rpsblast)                            # searching method 'hmmer' or 'rpsblast'
-  -hdc ./db/hmm/lysin_reported_CBD.hmm              # CBD hmmer database path
-  -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD structures(hmm files)
   -wkdir ./test/                                    # work directory
+  -bp B                                             # 'B' for bacteria, 'P' for phage
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
+  -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
+  -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
+  -hdc ./db/hmm/lysin_reported_CBD.hmm              # CBD hmmer database path
+  -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD structures(hmm files)
   -hde ./db/hmm/lysin_reported_EAD.hmm              # EAD hmmer database path
   -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD structures(hmm files)
   -hcov 80                                          # hmmer region coverage(hmmer)
   -hacc 50                                          # hmmer accuracy(hmmer)
   -hol 80                                           # hmmer cutoff of overlap in the same region(hmmer)
-  -bp B                                             # 'B' for bacteria, 'P' for phage
-  -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
-  -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
   -r ./ref.fasta                                    # reported lysin reference fasta (optional parammeter, comparative similarity with known reported sequences)
 ```
 For **'lysin_reported_CBD.txt'** and **'lysin_reported_EAD.txt'**, the first colum is **'.hmm'** file prefix, Pfam ID.
@@ -408,13 +408,13 @@ python lysins_finder_super.py
   -p /.../input_path/                               # genome sequence path, genome fasta file suffix is '.fna'
   -t Bacteria (or 'Virus')                          # prokka kingdom type; Bacteria or Virus (for phages)
   -c 0.95                                           # cdhit cluster cutoff
+  -m rpsblast (or hmmer)                            # searching method 'hmmer' or 'rpsblast'
   -wkdir ./test/                                    # work directory
+  -bp B                                             # 'B' for bacteria, 'P' for phage
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
-  -bp B                                             # 'B' for bacteria, 'P' for phage
   -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
   -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
-  -m rpsblast (or hmmer)                            # searching method 'hmmer' or 'rpsblast'
   -EI /path/EAD_info.csv                            # EAD information(.csv, rpsblast)
   -CI /path/CBD_info.csv                            # CBD information(.csv, rpsblast)
   -rc 1e-5                                          # rpsblast evalue cutoff(rpsblast)
