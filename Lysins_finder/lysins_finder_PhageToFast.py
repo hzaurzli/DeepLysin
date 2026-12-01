@@ -811,7 +811,7 @@ if __name__ == "__main__":
     parser.add_argument("-r", "--ref", default='', required=False, type=str, help="reference lysins sequences")
     parser.add_argument("-m", "--method", default='hmmer', required=True, type=str, help="searching method 'hmmer' or 'rpsblast'")
     parser.add_argument("--orf_method", type=str, required=True, default='orfipy', help="ORFs prediction method (Add: orfipy; Not: prodigal-gv)")
-    parser.add_argument("--meta_mode", action="store_true", required=False, default=True, help="Use metagenomic mode (default: True; Only in prodigal-gv mode)")
+    parser.add_argument("--meta_mode", action="store_true", required=False, default=False, help="Use metagenomic mode (default: True; Only in prodigal-gv mode)")
     
     parser.add_argument("-hc", "--hmmer_cutoff", default=1e-5,required=False, type=float, help="hmmer search evalue cutoff(hmmer)")
     parser.add_argument("-hdc", "--hmmer_db_CBD", required=False, type=str, help="CBD hmmer database path(hmmer)")
