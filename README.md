@@ -389,6 +389,7 @@ python lysins_finder_super.py
   -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD structures(hmm files)
   -hde ./db/hmm/lysin_reported_EAD.hmm              # EAD hmmer database path
   -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD structures(hmm files)
+  -hc 1e-5                                          # hmmer evalue cutoff(hmmer)
   -hcov 80                                          # hmmer region coverage(hmmer)
   -hacc 50                                          # hmmer accuracy(hmmer)
   -hol 80                                           # hmmer cutoff of overlap in the same region(hmmer)
