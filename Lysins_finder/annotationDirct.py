@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 #
-#  Lysins_finder_super.py 
+#  annotationDirct.py 
 #
 #  Copyright 2025 Small runze
 #  <small.runze@gmail.com> Small runze
@@ -692,10 +692,10 @@ if __name__ == "__main__":
     parser.add_argument("-c", "--cdhit_cutoff", default=0.95,required=False, type=float, help="cdhit cluster cutoff")
     
     parser.add_argument("-hc", "--hmmer_cutoff", default=1e-5,required=False, type=float, help="hmmer search evalue cutoff(hmmer)")
-    parser.add_argument("-hdc", "--hmmer_db_CBD", required=False, type=str, help="CBD hmmer database path(hmmer)")
-    parser.add_argument("-rlc", "--reported_lysin_CBD", required=False, type=str, help="reported lysin CBD structures(hmm files,hmmer)")
-    parser.add_argument("-hde", "--hmmer_db_EAD", required=False, type=str, help="EAD hmmer database path(hmmer)")
-    parser.add_argument("-rle", "--reported_lysin_EAD", required=False, type=str, help="reported lysin EAD structures(hmm files,hmmer)")
+    parser.add_argument("-hdc", "--hmmer_db_CBD", required=False, type=str, help="CBD hmmer database path('.hmm' file)")
+    parser.add_argument("-rlc", "--reported_lysin_CBD", required=False, type=str, help="reported lysin CBD ID table('.txt' file,hmmer)")
+    parser.add_argument("-hde", "--hmmer_db_EAD", required=False, type=str, help="EAD hmmer database path('.hmm' file)")
+    parser.add_argument("-rle", "--reported_lysin_EAD", required=False, type=str, help="reported lysin EAD ID table('.txt' file,hmmer)")
     parser.add_argument("-hcov", "--hmmer_coverage", required=False, default=80, type=float, help="hmmer region coverage(hmmer)")
     parser.add_argument("-hacc", "--hmmer_accuracy", required=False, default=50, type=float, help="hmmer accuracy(hmmer)")
     parser.add_argument("-hol", "--hmmer_over_lap", required=False, default=80, type=float, help="hmmer cutoff of overlap in the same region(hmmer)")
