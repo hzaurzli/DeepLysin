@@ -101,12 +101,12 @@ python lysins_finder.py
   -t Viruses (for phages or prophages)              # prokka kingdom type; Viruses (for phages or prophages)
   -c 0.95                                           # cdhit cluster cutoff
   -hd ./db/hmm/lysin_reported.hmm                   # hmmer database path
-  -rl ./db/hmm/lysin_reported.txt                   # reported lysin structures(hmm files)
+  -rl ./db/hmm/lysin_reported.txt                   # reported lysin ID table('.hmm' file)
   -wkdir ./test/                                    # work directory
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
   -hde ./db/hmm/lysin_reported_EAD.hmm              # EAD hmmer database path
-  -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD structures(hmm files)
+  -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD ID table('.hmm' file)
   -bp B                                             # 'B' for bacteria, 'P' for phage
   -r ./ref.fasta                                    # reported lysin reference fasta (optional parammeter, comparative similarity with known reported sequences)
 ```
@@ -385,10 +385,10 @@ python lysins_finder_super.py
   -mu 50000                                         # upper proteins molecular weight
   -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
   -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
-  -hdc ./db/hmm/lysin_reported_CBD.hmm              # CBD hmmer database path
-  -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD structures(hmm files)
-  -hde ./db/hmm/lysin_reported_EAD.hmm              # EAD hmmer database path
-  -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD structures(hmm files)
+  -hdc ./db/hmm/lysin_reported_CBD.hmm              # CBD hmmer database path('.hmm' file)
+  -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD ID table('.txt' file)
+  -hde ./db/hmm/lysin_reported_EAD.hmm              # EAD hmmer database path('.hmm' file)
+  -rle ./db/hmm/lysin_reported_EAD.txt              # reported lysin EAD ID table('.txt' file)
   -hc 1e-5                                          # hmmer evalue cutoff(hmmer)
   -hcov 80                                          # hmmer region coverage(hmmer)
   -hacc 50                                          # hmmer accuracy(hmmer)
