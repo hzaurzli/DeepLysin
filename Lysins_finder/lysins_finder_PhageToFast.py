@@ -822,8 +822,8 @@ if __name__ == "__main__":
     parser.add_argument("-hacc", "--hmmer_accuracy", required=False, default=50, type=float, help="hmmer accuracy(hmmer)")
     parser.add_argument("-hol", "--hmmer_over_lap", required=False, default=80, type=float, help="hmmer cutoff of overlap in the same region(hmmer)")
     
-    parser.add_argument("-EI", "--EAD_info", required=False, type=str, help="EAD information('.csv', rpsblast)")
-    parser.add_argument("-CI", "--CBD_info", required=False, type=str, help="CBD information('.csv', rpsblast)")
+    parser.add_argument("-EI", "--EAD_info", required=False, type=str, help="EAD information('.csv' file,rpsblast)")
+    parser.add_argument("-CI", "--CBD_info", required=False, type=str, help="CBD information('.csv' file,rpsblast)")
     parser.add_argument("-rc", "--rpsblast_cutoff", default=1e-5,required=False, type=float, help="rpsblast evalue cutoff(rpsblast)")
     parser.add_argument("-rcov", "--rpsblast_coverage", required=False, default=80, type=float, help="rpbblast region coverage(rpsblast)")
     parser.add_argument("-rident", "--rpsblast_identity", required=False, default=20, type=float, help="rpbblast identity(rpsblast)")
