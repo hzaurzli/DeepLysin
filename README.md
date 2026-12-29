@@ -10,7 +10,8 @@ Python version
 Python 3.8
 
 # Try another channel maybe fast
--i https://pypi.tuna.tsinghua.edu.cn/simple (pip); -c https://pypi.tuna.tsinghua.edu.cn/simple (conda)
+-i https://pypi.tuna.tsinghua.edu.cn/simple (pip)
+-c https://pypi.tuna.tsinghua.edu.cn/simple (conda)
 ```
 
 Independent env:
