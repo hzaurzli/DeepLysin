@@ -328,12 +328,12 @@ python3 Predict_costom.py -f ./datasets/target_lysin.fa -o data.csv -m ./Models/
 If an error occurs:
 ```
 from subprocess import _args_from_interpreter_flags
-ImportError: cannot import name '_args_from_interpreter_flags' from 'subprocess' (/home/user/mambaforge/envs/deeplysin/lib/python3.7/subprocess.py)
+ImportError: cannot import name '_args_from_interpreter_flags' from 'subprocess' (/home/user/mambaforge/envs/deeplysin/lib/python3.8/subprocess.py)
 ```
 
 Please enter the corresponding virtual environment to remove the following statements:
 ```
-cd "/home/.../miniconda3/envs/deeplysin/lib/python3.7/multiprocessing/
+cd "/home/.../miniconda3/envs/deeplysin/lib/python3.8/multiprocessing/
 vi util.py
 ```
 
