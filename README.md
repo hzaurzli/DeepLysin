@@ -417,7 +417,7 @@ python lysins_finder_super.py
   -bp B                                             # 'B' for bacteria, 'P' for phage
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
-  -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
+  -pp DBSCAN_SWA                                    # prophage predict method ('phispy': phispy mode; 'DBSCAN_SWA': DBSCAN-SWA mode)
   -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
   -EI /path/EAD_info.csv                            # EAD information('.csv', rpsblast)
   -CI /path/CBD_info.csv                            # CBD information('.csv', rpsblast)
@@ -443,7 +443,7 @@ python lysins_finder_PhageToFast.py
   -p /.../input_path/                               # genome sequence path, genome fasta file suffix is '.fna'
   -c 0.95                                           # cdhit cluster cutoff
   -wkdir ./test/                                    # work directory
-  --orf_method prodigal_gv                          # ORFs prediction method (orfipy: ORFipy mode; prodigal_gv: prodigal-gv mode)
+  --orf_method prodigal_gv                          # ORFs prediction method ('orfipy': ORFipy mode; 'prodigal_gv': prodigal-gv mode)
   --meta_mode                                       # Use metagenomic mode (default: True; Only in prodigal-gv mode)
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
