@@ -810,7 +810,7 @@ if __name__ == "__main__":
     parser.add_argument("-ml", "--MWL", required=False, default=10000, type=float, help="lower proteins molecular weight")
     parser.add_argument("-r", "--ref", default='', required=False, type=str, help="reference lysins sequences")
     parser.add_argument("-m", "--method", default='hmmer', required=True, type=str, help="searching method 'hmmer' or 'rpsblast'")
-    parser.add_argument("--orf_method", type=str, required=True, default='orfipy', help="ORFs prediction method (orfipy: ORFipy mode; prodigal_gv: prodigal-gv mode)")
+    parser.add_argument("--orf_method", type=str, required=True, default='orfipy', help="ORFs prediction method ('orfipy': ORFipy mode; 'prodigal_gv': prodigal-gv mode)")
     parser.add_argument("--meta_mode", action="store_true", required=False, default=False, help="Use metagenomic mode (default: True; Only in prodigal-gv mode)")
     
     parser.add_argument("-hc", "--hmmer_cutoff", default=1e-5,required=False, type=float, help="hmmer search evalue cutoff(hmmer)")
