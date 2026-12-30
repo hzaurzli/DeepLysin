@@ -386,7 +386,7 @@ python lysins_finder_super.py
   -bp B                                             # 'B' for bacteria, 'P' for phage
   -ml 10000                                         # lower proteins molecular weight
   -mu 50000                                         # upper proteins molecular weight
-  -pp DBSCAN_SWA                                    # prophage predict method ('phispy' or 'DBSCAN-SWA')
+  -pp DBSCAN_SWA                                    # prophage predict method ('phispy': phispy mode; 'DBSCAN_SWA': DBSCAN-SWA mode)
   -ds /path/bin/dbscan-swa.py                       # path of dbscan-swa.py, if prophage predict method is 'DBSCAN-SWA'
   -hdc ./db/hmm/lysin_reported_CBD.hmm              # CBD hmmer database path('.hmm' file)
   -rlc ./db/hmm/lysin_reported_CBD.txt              # reported lysin CBD domain ID table('.txt' file, hmmer)
