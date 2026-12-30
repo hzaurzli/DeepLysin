@@ -87,7 +87,7 @@ signalp6 --help
 source activate deeplysin
 
 # install
-pip3 install -U pybiolib
+pip3 install -U pybiolib==1.0.24
 ```
 
 ### Find putative lysins
