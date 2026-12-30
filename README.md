@@ -73,6 +73,8 @@ cd signalp6_fast/
 
 # pip install
 pip install signalp-6-package/
+# if build dependency failure
+pip install signalp-6-package/ --no-build-isolation
 
 # move distilled_model_signalp6.pt
 cp /home/.../signalp6_fast/signalp-6-package/models/distilled_model_signalp6.pt /home/.../miniconda3/envs/deeplysin/lib/python3.8/site-packages/signalp/model_weights/
